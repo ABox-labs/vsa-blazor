@@ -1,0 +1,6 @@
+_commit: v1.0.0
+_src_path: gh:ABox-labs/template
+name: VsaBlazor
+new_repo: true
+windows_tests: true
+

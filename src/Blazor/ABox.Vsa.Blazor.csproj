@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Description>Blazor views for a Vertical Slice Architecture app: components that show presenters, and requests to the browser.</Description>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+    <PackageReference Include="ABox.Vsa" Version="0.1.0-preview.11" />
+    <None Include="buildTransitive/*" Pack="true" PackagePath="buildTransitive/" />
+  </ItemGroup>
+</Project>

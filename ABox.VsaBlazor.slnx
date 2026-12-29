@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Blazor/ABox.Vsa.Blazor.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Blazor.Tests/ABox.Vsa.Blazor.Tests.csproj" />
+  </Folder>
+</Solution>
